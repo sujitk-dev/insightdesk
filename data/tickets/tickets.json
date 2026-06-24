@@ -1,0 +1,188 @@
+[
+  {
+    "id": "TKT-001",
+    "customer_question": "How do I export my data from CloudFlow?",
+    "intent": "how_to",
+    "resolution": "Guided customer to Dashboard > Workflows > Export. Customer successfully downloaded CSV.",
+    "tags": [
+      "export",
+      "data",
+      "csv"
+    ],
+    "resolved_at": "2025-01-10T10:30:00Z"
+  },
+  {
+    "id": "TKT-002",
+    "customer_question": "How do I reset my password? I forgot it.",
+    "intent": "how_to",
+    "resolution": "Directed customer to cloudflow.io/login > Forgot Password. Reset email sent successfully.",
+    "tags": [
+      "password",
+      "reset",
+      "login"
+    ],
+    "resolved_at": "2025-01-11T09:15:00Z"
+  },
+  {
+    "id": "TKT-003",
+    "customer_question": "How do I invite team members to my workspace?",
+    "intent": "how_to",
+    "resolution": "Guided to Settings > Team > Invite Members. Customer sent invites successfully.",
+    "tags": [
+      "team",
+      "invite",
+      "collaboration"
+    ],
+    "resolved_at": "2025-01-12T14:20:00Z"
+  },
+  {
+    "id": "TKT-004",
+    "customer_question": "How do I connect CloudFlow to Slack?",
+    "intent": "how_to",
+    "resolution": "Directed to Settings > Integrations > Slack. Customer connected workspace successfully.",
+    "tags": [
+      "slack",
+      "integration",
+      "setup"
+    ],
+    "resolved_at": "2025-01-13T11:45:00Z"
+  },
+  {
+    "id": "TKT-005",
+    "customer_question": "My API key stopped working after the v2.3 update. Getting ERR_401.",
+    "intent": "bug",
+    "resolution": "v2.3 requires new API key format. Guided customer to regenerate key in Settings > API Keys.",
+    "tags": [
+      "api",
+      "v2.3",
+      "ERR_401",
+      "bug"
+    ],
+    "resolved_at": "2025-01-14T16:00:00Z"
+  },
+  {
+    "id": "TKT-006",
+    "customer_question": "I keep getting ERR_429 when calling the API. My workflows are failing.",
+    "intent": "bug",
+    "resolution": "Customer exceeded 1000 req/hour rate limit on Pro plan. Advised to implement retry logic with backoff.",
+    "tags": [
+      "api",
+      "rate-limit",
+      "ERR_429"
+    ],
+    "resolved_at": "2025-01-15T13:30:00Z"
+  },
+  {
+    "id": "TKT-007",
+    "customer_question": "My workflow automation stopped running. No error shown.",
+    "intent": "bug",
+    "resolution": "Found workflow was paused due to exceeded monthly run limit. Upgraded customer to Pro plan.",
+    "tags": [
+      "workflow",
+      "automation",
+      "limit"
+    ],
+    "resolved_at": "2025-01-16T10:00:00Z"
+  },
+  {
+    "id": "TKT-008",
+    "customer_question": "I was charged twice this month. I need a refund immediately.",
+    "intent": "billing",
+    "resolution": "Confirmed duplicate charge due to payment retry. Issued full refund — will appear in 3-5 business days.",
+    "tags": [
+      "billing",
+      "refund",
+      "duplicate-charge"
+    ],
+    "resolved_at": "2025-01-17T09:00:00Z"
+  },
+  {
+    "id": "TKT-009",
+    "customer_question": "How do I cancel my Pro subscription?",
+    "intent": "billing",
+    "resolution": "Guided to Settings > Billing > Cancel Plan. Customer cancelled and retains Pro until Feb 1.",
+    "tags": [
+      "billing",
+      "cancel",
+      "subscription"
+    ],
+    "resolved_at": "2025-01-18T15:00:00Z"
+  },
+  {
+    "id": "TKT-010",
+    "customer_question": "I need an invoice for my company for the last 3 months.",
+    "intent": "billing",
+    "resolution": "Directed to Settings > Billing > Invoice History. Customer downloaded all 3 invoices.",
+    "tags": [
+      "billing",
+      "invoice",
+      "company"
+    ],
+    "resolved_at": "2025-01-19T11:00:00Z"
+  },
+  {
+    "id": "TKT-011",
+    "customer_question": "This is absolutely unacceptable! My account has been locked for 3 days and nobody is helping me. I am losing business!",
+    "intent": "complaint",
+    "resolution": "ESCALATED TO HUMAN AGENT. Senior support unlocked account, found 2FA issue. Offered 1 month free as compensation.",
+    "tags": [
+      "complaint",
+      "account-locked",
+      "escalated",
+      "urgent"
+    ],
+    "resolved_at": "2025-01-20T08:00:00Z"
+  },
+  {
+    "id": "TKT-012",
+    "customer_question": "I have been billed 5 times for the same month! This is fraud! I want to speak to a manager RIGHT NOW!",
+    "intent": "complaint",
+    "resolution": "ESCALATED TO HUMAN AGENT. Billing team found payment gateway error. All duplicate charges refunded within 24 hours.",
+    "tags": [
+      "complaint",
+      "billing",
+      "escalated",
+      "urgent",
+      "fraud"
+    ],
+    "resolved_at": "2025-01-21T10:00:00Z"
+  },
+  {
+    "id": "TKT-013",
+    "customer_question": "Your service has been down for 2 hours during our product launch. This is completely unacceptable!",
+    "intent": "complaint",
+    "resolution": "ESCALATED TO HUMAN AGENT. Incident team engaged. Service restored. Customer given 2 months free credit.",
+    "tags": [
+      "complaint",
+      "downtime",
+      "escalated",
+      "urgent"
+    ],
+    "resolved_at": "2025-01-22T14:00:00Z"
+  },
+  {
+    "id": "TKT-014",
+    "customer_question": "How do I generate an API key for my production app?",
+    "intent": "how_to",
+    "resolution": "Guided to Settings > API Keys > Generate New Key. Customer created key with Write permissions.",
+    "tags": [
+      "api",
+      "setup",
+      "production"
+    ],
+    "resolved_at": "2025-01-23T09:30:00Z"
+  },
+  {
+    "id": "TKT-015",
+    "customer_question": "I upgraded to Pro but I am still seeing Free plan limits.",
+    "intent": "billing",
+    "resolution": "Found upgrade payment pending. Manually activated Pro plan. Customer confirmed limits removed.",
+    "tags": [
+      "billing",
+      "upgrade",
+      "pro",
+      "limits"
+    ],
+    "resolved_at": "2025-01-24T16:30:00Z"
+  }
+]
